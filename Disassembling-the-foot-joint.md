@@ -32,7 +32,7 @@ Before you can siassemble the foot joint you need to have performed and mastered
 - [x] [Screw driver 2mm](https://github.com/utaschulz1/20211108_wiki_exercise/wiki/Screw-drivers)
 - [x] [Pliers](https://github.com/utaschulz1/20211108_wiki_exercise/wiki/Pliers)
 
-##STEPS
+## STEPS
 
 1. Unhook the springs
 
