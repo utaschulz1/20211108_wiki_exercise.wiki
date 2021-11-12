@@ -1,1 +1,1 @@
-On this page you will learn more about the rib.
+On this page you will learn what the rib is.
