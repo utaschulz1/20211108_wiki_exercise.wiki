@@ -35,4 +35,13 @@ Before you can siassemble the foot joint you need to have performed and mastered
 ##STEPS
 
 1. Unhook the springs
-   ![WArning](https://user-images.githubusercontent.com/17710095/141512671-87616e72-9e15-4273-8b85-14d47d1c9f8d.jpg) Springs can break, especially when they are [needle springs](https://github.com/utaschulz1/20211108_wiki_exercise/wiki/Needle-springs). Rush or pull the spring 1 to 2mm, just enough to unhook it from the holder.
+
+    ![WArning](https://user-images.githubusercontent.com/17710095/141512671-87616e72-9e15-4273-8b85-14d47d1c9f8d.jpg) Springs can break, especially when they are [needle springs](https://github.com/utaschulz1/20211108_wiki_exercise/wiki/Needle-springs). Push or pull the spring 1 to 2mm, just enough to unhook it from the holder.
+
+2. Unscrew the rod. To do so, grab the outer end of rod with your fingers or pliers and pull horizontally.
+
+3. Pull out the rod. To do so grab the outer end of the rod with your fingers or liers and pull horizontally.
+
+    ![WArning](https://user-images.githubusercontent.com/17710095/141512671-87616e72-9e15-4273-8b85-14d47d1c9f8d.jpg) Always pull the rod inline with the  [rib](https://github.com/utaschulz1/20211108_wiki_exercise/wiki/Rib).
+
+4. Put the 2 keys and the rod on the marks on the fott joint sheet you have prepared when you [set up your workplace](https://github.com/utaschulz1/20211108_wiki_exercise/wiki/Setting-up-you-workplace).
