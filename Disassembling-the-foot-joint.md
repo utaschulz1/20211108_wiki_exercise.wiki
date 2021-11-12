@@ -4,7 +4,25 @@ Flute Repair > Disassembling the flute > Disassembling the foot joint
 
 # Disassembling the foot joint
 <details>
-<summary>How do I dropdown?</summary>
+<summary>The foot joint assembly</summary>
 <br>
-This is how you dropdown.
+The foot joint consists of 3 keys:
+<ul>
+<li> D key</li>
+<ul>
+<li> The D key is closed.</li>
+</ul>
+<li> C# key </li>
+<li> C key</li>
+<ul>
+<li>If you close the C key roller the C# key will close as well.</li>
+</ul>
+</ul>
 </details>
+
+## Prerequisites
+Before you can siassemble the foot joint you need to have performed and mastered the following:
+
+- [x] Setting up your workplace
+- [x] How to unhook springs
+- [x] How to unscrew screw and rods
