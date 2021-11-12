@@ -23,6 +23,6 @@ The foot joint consists of 3 keys:
 ## Prerequisites
 Before you can siassemble the foot joint you need to have performed and mastered the following:
 
-- [x] Setting up your workplace
+- [x] [Setting up your workplace](https://github.com/utaschulz1/20211108_wiki_exercise/wiki/Setting-up-you-workplace)
 - [x] How to unhook springs
 - [x] How to unscrew screw and rods
