@@ -24,5 +24,10 @@ The foot joint consists of 3 keys:
 Before you can siassemble the foot joint you need to have performed and mastered the following:
 
 - [x] [Setting up your workplace](https://github.com/utaschulz1/20211108_wiki_exercise/wiki/Setting-up-you-workplace)
-- [x] How to unhook springs
-- [x] How to unscrew screw and rods
+- [x] [How to unhook springs](https://github.com/utaschulz1/20211108_wiki_exercise/wiki/How-to-unhook-springs
+- [x] [How to unscrew screw and rods](https://github.com/utaschulz1/20211108_wiki_exercise/wiki/How-to-unscrew-screws-and-rods
+
+## Tools/Materials needed
+- [x] [Spring hook]()
+- [x] [Screw driver 2mm]()
+- [x] [Pliers]()
